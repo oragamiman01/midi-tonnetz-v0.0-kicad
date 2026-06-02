@@ -1,0 +1,19 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "12aeae68-b47f-469f-8027-cd87e337a5ec")
+	(paper "A4")
+	(title_block
+		(title "midi-tonnetz")
+		(rev "v0.0")
+		(company "Preston Gonzales")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
