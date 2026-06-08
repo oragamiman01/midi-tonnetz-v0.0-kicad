@@ -648,7 +648,7 @@
         "uuid": "12aeae68-b47f-469f-8027-cd87e337a5ec"
       }
     ],
-    "used_designators": "U1-4",
+    "used_designators": "CN1,X1,R1-2,LED1,L1,H1,SW1,C1-13,D1-2,U1-6",
     "variants": []
   },
   "sheets": [
