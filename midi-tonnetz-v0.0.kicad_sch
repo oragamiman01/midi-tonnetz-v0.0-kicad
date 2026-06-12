@@ -5997,6 +5997,167 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:VDD"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VDD"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VDD\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VDD_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VDD_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "What capacitor goes here?"
+		(exclude_from_sim no)
+		(at 179.07 65.024 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3137b5c4-0142-4a56-bee2-8bdc383871b5")
+	)
+	(junction
+		(at 25.4 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0bb7bf1c-b6eb-4fbb-8d22-7ce0f1ed4384")
+	)
+	(junction
+		(at 147.32 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d975d05-6d58-45b2-b4ce-26581b7e717a")
 	)
 	(junction
 		(at 205.74 50.8)
@@ -6017,16 +6178,82 @@
 		(uuid "17c670e5-0e57-4d7e-a109-578fe397d516")
 	)
 	(junction
+		(at 218.44 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17e8cc89-7df0-410b-9da8-bcc8deb17cbd")
+	)
+	(junction
+		(at 113.03 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "18202932-5486-45ac-861c-c6d2762a15e6")
+	)
+	(junction
+		(at 19.05 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "19d61011-03f2-4d69-8b6e-5d86023b6acd")
+	)
+	(junction
+		(at 25.4 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "269d1a6f-ff9b-43b3-a39c-7896eee6af3f")
+	)
+	(junction
+		(at 139.7 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "289a2113-a477-4353-9b31-7290e7e931f9")
+	)
+	(junction
+		(at 25.4 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "328e2425-2746-4679-a437-692bd63a0789")
+	)
+	(junction
+		(at 139.7 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "32a894f9-0ece-4096-840b-4969f3ca0aa7")
+	)
+	(junction
+		(at 19.05 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "343e5a02-14b6-4759-be51-ea4a2d49e3a4")
+	)
+	(junction
+		(at 146.05 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4baf3187-75b4-477e-94d0-138df91820c4")
+	)
+	(junction
 		(at 182.88 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4cc1b181-95f0-4aa4-a5ef-0984aa228aaf")
 	)
 	(junction
+		(at 191.77 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "548749c1-caa6-41cb-9a5c-ac6324a1a6ca")
+	)
+	(junction
 		(at 222.25 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "56220ad3-c2f4-47e7-8bdf-56415580c9d6")
+	)
+	(junction
+		(at 120.65 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5c8e8847-619c-4b6f-8c24-d162a195c6f5")
 	)
 	(junction
 		(at 187.96 33.02)
@@ -6041,10 +6268,112 @@
 		(uuid "60df8bdc-445c-4333-a5e7-6fea874d491b")
 	)
 	(junction
+		(at 265.43 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6264f410-fff3-4971-91f2-709b47a8c179")
+	)
+	(junction
+		(at 120.65 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "62e62613-7ea6-4ddd-8387-61ed5f224cfb")
+	)
+	(junction
+		(at 163.83 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "67dce9eb-5bb8-4a0b-8899-f76168b3d279")
+	)
+	(junction
+		(at 25.4 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e8b09dd-17cf-4683-a3af-ff72cf01b7e2")
+	)
+	(junction
+		(at 121.92 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d61c6b3-fa18-4a5e-ad33-87f45f164116")
+	)
+	(junction
+		(at 191.77 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f5ae79b-b9a0-47ee-a1e8-b76c0cd8474b")
+	)
+	(junction
+		(at 151.13 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8b80a05e-e9b2-4e4b-b613-02240cf11883")
+	)
+	(junction
 		(at 203.2 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "991965e7-17c2-459d-8100-8b6db8ad7ae5")
+	)
+	(junction
+		(at 27.94 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9a78d2ab-24a7-474f-8219-5992dc9fdb4a")
+	)
+	(junction
+		(at 191.77 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f98d8d9-c16e-4ef6-b84f-9918bf3664e6")
+	)
+	(junction
+		(at 248.92 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a0d3a41d-d1e2-4521-bd72-cf3c1f3ac1b9")
+	)
+	(junction
+		(at 104.14 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a2ebbb9d-0520-4d61-af10-111cbee64844")
+	)
+	(junction
+		(at 204.47 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b781d0c8-390b-4bec-bed5-487cd9168bcd")
+	)
+	(junction
+		(at 113.03 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b8f222b5-d6b2-4339-a03a-b2a62c1b28c0")
+	)
+	(junction
+		(at 19.05 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb0d15b2-d7a2-4e16-ab33-d35b4072569c")
+	)
+	(junction
+		(at 190.5 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb26ab0a-e2df-48ed-b749-2a9fe2f2d70b")
+	)
+	(junction
+		(at 275.59 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd919340-59b7-4eb7-b4b1-35125246304e")
+	)
+	(junction
+		(at 152.4 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c0ca6bb9-e373-48ff-af36-eda39bec1662")
 	)
 	(junction
 		(at 241.3 24.13)
@@ -6053,10 +6382,28 @@
 		(uuid "c157ffab-81c9-40e7-a598-96cac1ba7abd")
 	)
 	(junction
+		(at 52.07 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c373454a-8f64-4623-91ab-a3d3d7490539")
+	)
+	(junction
 		(at 190.5 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c72440db-c127-4bc5-9956-1e9aa55243b6")
+	)
+	(junction
+		(at 275.59 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c95e329a-61e8-409d-a2c5-fde6e6246c4d")
+	)
+	(junction
+		(at 186.69 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d06a7723-2a28-4331-bed2-840ac2644ecf")
 	)
 	(junction
 		(at 190.5 40.64)
@@ -6065,10 +6412,42 @@
 		(uuid "d0a51763-63a5-4499-9e72-298b59a19ae3")
 	)
 	(junction
+		(at 19.05 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da0f3d0d-4099-4687-99f3-6e69d4e2a1ec")
+	)
+	(junction
+		(at 265.43 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dea14869-99b2-41e2-8631-698a88845ea7")
+	)
+	(junction
 		(at 213.36 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e07896ea-cbb6-4deb-8edf-a20a179b717b")
+	)
+	(junction
+		(at 120.65 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e646618b-f1d9-4d92-a244-dee24ee806c9")
+	)
+	(junction
+		(at 52.07 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7d020ca-795e-4491-9aa2-698a1a2e2e63")
+	)
+	(no_connect
+		(at 119.38 80.01)
+		(uuid "05fd4601-2362-42e8-86b0-201602d83b4e")
+	)
+	(no_connect
+		(at 73.66 80.01)
+		(uuid "076637d6-e8f3-4b83-8ed3-cebf6fd326ea")
 	)
 	(no_connect
 		(at 181.61 104.14)
@@ -6083,8 +6462,24 @@
 		(uuid "380ae985-f108-4cc2-a7b6-dfd2aa4f7c42")
 	)
 	(no_connect
+		(at 119.38 92.71)
+		(uuid "3e9c7b34-b2ce-44ab-9f5c-2ce7801da65d")
+	)
+	(no_connect
 		(at 181.61 101.6)
 		(uuid "45310e60-d346-49ec-801f-250d191e9764")
+	)
+	(no_connect
+		(at 73.66 85.09)
+		(uuid "4657bf7e-38b2-45ce-8b3c-bb0edaafce8c")
+	)
+	(no_connect
+		(at 119.38 90.17)
+		(uuid "5291a31e-ace8-48b8-bcc8-f08531f6b5cf")
+	)
+	(no_connect
+		(at 119.38 77.47)
+		(uuid "56a75a9c-2429-406b-8237-bc56a9232a8a")
 	)
 	(no_connect
 		(at 128.27 86.36)
@@ -6099,6 +6494,10 @@
 		(uuid "71a6c026-3fd0-4000-94bb-0126ccae0518")
 	)
 	(no_connect
+		(at 119.38 82.55)
+		(uuid "75255a08-ea6b-444e-9e0a-bc07cbf80b5a")
+	)
+	(no_connect
 		(at 181.61 88.9)
 		(uuid "911bed72-35e6-4a0a-b5f4-42d0ece0006a")
 	)
@@ -6107,8 +6506,20 @@
 		(uuid "9afa6a12-60fb-4e42-90ce-b2187950817a")
 	)
 	(no_connect
+		(at 73.66 82.55)
+		(uuid "9b81dffd-d5d7-4086-94d7-5ea0ac40cae3")
+	)
+	(no_connect
 		(at 128.27 88.9)
 		(uuid "9c10b6d6-c49c-4379-97e5-942e9b1c4455")
+	)
+	(no_connect
+		(at 119.38 87.63)
+		(uuid "9c265ba2-494e-4eef-9a4a-9ab71c3a87df")
+	)
+	(no_connect
+		(at 119.38 85.09)
+		(uuid "b5fa3768-fc16-461d-b2d5-b1e83689eb17")
 	)
 	(no_connect
 		(at 200.66 30.48)
@@ -6127,8 +6538,46 @@
 		(uuid "e0a43815-1077-4e7e-8fc5-9f57d57d0e8b")
 	)
 	(no_connect
+		(at 73.66 77.47)
+		(uuid "e756fe83-18a8-4df5-9eb6-bf3e6643dd0d")
+	)
+	(no_connect
+		(at 119.38 95.25)
+		(uuid "f64bf35e-08c8-47cc-9a14-3d0b35932539")
+	)
+	(no_connect
 		(at 185.42 30.48)
 		(uuid "f7952f34-518e-42d2-a611-ff07382e0a27")
+	)
+	(wire
+		(pts
+			(xy 120.65 130.81) (xy 113.03 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04769281-46f0-4432-8ac2-f2b0fa391873")
+	)
+	(wire
+		(pts
+			(xy 153.67 121.92) (xy 153.67 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04778d8a-b1ff-4490-9985-97ac62ed8972")
+	)
+	(wire
+		(pts
+			(xy 151.13 144.78) (xy 161.29 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05f7ef06-ff3b-4c19-bf58-199179fa3948")
 	)
 	(wire
 		(pts
@@ -6142,6 +6591,36 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 139.7) (xy 168.91 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bc32fe2-72a5-4cd0-91e2-c184b27894a8")
+	)
+	(wire
+		(pts
+			(xy 129.54 139.7) (xy 129.54 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c28271e-5a62-4ead-8bd3-6c4cd73d540a")
+	)
+	(wire
+		(pts
+			(xy 147.32 168.91) (xy 147.32 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d6fa99d-2cae-4484-8159-09cabf288553")
+	)
+	(wire
+		(pts
 			(xy 275.59 24.13) (xy 275.59 38.1)
 		)
 		(stroke
@@ -6149,6 +6628,16 @@
 			(type default)
 		)
 		(uuid "0d8f6016-0c75-4e37-97dd-b0b94bb4128e")
+	)
+	(wire
+		(pts
+			(xy 191.77 66.04) (xy 195.58 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ed6fc7f-8b9e-4d03-a23d-d5116ee85d4e")
 	)
 	(wire
 		(pts
@@ -6162,6 +6651,96 @@
 	)
 	(wire
 		(pts
+			(xy 27.94 44.45) (xy 27.94 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10973e86-f68f-45f2-b1a1-09c35ce42a64")
+	)
+	(wire
+		(pts
+			(xy 130.81 22.86) (xy 139.7 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10c71565-ac71-4990-bd25-2fc05346f885")
+	)
+	(wire
+		(pts
+			(xy 29.21 73.66) (xy 25.4 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11820081-452f-4071-9c39-22840e3aebd3")
+	)
+	(wire
+		(pts
+			(xy 203.2 163.83) (xy 203.2 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12615f54-06a0-40e1-8f81-97c324899339")
+	)
+	(wire
+		(pts
+			(xy 123.19 91.44) (xy 128.27 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13971961-9c8e-4f7e-9e94-9882645dd7d2")
+	)
+	(wire
+		(pts
+			(xy 60.96 87.63) (xy 73.66 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1478bf4b-d44b-4278-bf20-4edda0547f9e")
+	)
+	(wire
+		(pts
+			(xy 48.26 46.99) (xy 25.4 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "186d269a-af9f-491d-bea6-b700168e7d8e")
+	)
+	(wire
+		(pts
+			(xy 27.94 71.12) (xy 27.94 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18b01109-cc44-44cb-8bc0-c7de72c0df21")
+	)
+	(wire
+		(pts
+			(xy 151.13 139.7) (xy 154.94 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d38fbc8-1ccb-4e6a-acaa-c143f502d97f")
+	)
+	(wire
+		(pts
 			(xy 187.96 55.88) (xy 187.96 50.8)
 		)
 		(stroke
@@ -6169,6 +6748,106 @@
 			(type default)
 		)
 		(uuid "1d622224-a03c-407e-9d07-5bf132dbc098")
+	)
+	(wire
+		(pts
+			(xy 124.46 111.76) (xy 124.46 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f058d1f-3f7f-4364-995d-637e64b38afb")
+	)
+	(wire
+		(pts
+			(xy 113.03 143.51) (xy 120.65 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f2c32e5-9599-4b50-8ee6-d45c794e628e")
+	)
+	(wire
+		(pts
+			(xy 129.54 146.05) (xy 139.7 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20ffbe5f-9072-4ff2-a956-f9c09cc9b9e4")
+	)
+	(wire
+		(pts
+			(xy 158.75 128.27) (xy 63.5 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21480b2b-fb33-4601-9680-2d75af75a208")
+	)
+	(wire
+		(pts
+			(xy 69.85 100.33) (xy 69.85 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "224e2711-65e9-463c-84cf-af988be19d40")
+	)
+	(wire
+		(pts
+			(xy 66.04 78.74) (xy 66.04 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2252c466-df13-4aa3-b5b2-d60d5c7ab1cb")
+	)
+	(wire
+		(pts
+			(xy 27.94 53.34) (xy 29.21 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "236e227a-f2b9-4039-90bb-b36af075d809")
+	)
+	(wire
+		(pts
+			(xy 29.21 58.42) (xy 25.4 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2389e124-9f1c-4b7c-aef4-ad8ad1451999")
+	)
+	(wire
+		(pts
+			(xy 152.4 148.59) (xy 152.4 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23d22bed-99f2-4569-b962-c62395d89a19")
+	)
+	(wire
+		(pts
+			(xy 161.29 144.78) (xy 161.29 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24c52a53-81f5-4019-b1a2-ec006e9db023")
 	)
 	(wire
 		(pts
@@ -6182,6 +6861,66 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 31.75) (xy 38.1 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26822d20-cc2f-47c3-a425-fe3944f5c6e4")
+	)
+	(wire
+		(pts
+			(xy 104.14 44.45) (xy 104.14 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28531bc9-546f-42d5-ae74-6a41d7225dd7")
+	)
+	(wire
+		(pts
+			(xy 118.11 72.39) (xy 118.11 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29ea8076-40b7-4f7b-b61e-0f261839cc46")
+	)
+	(wire
+		(pts
+			(xy 191.77 85.09) (xy 191.77 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a1bec02-6c70-49df-8d59-c23d7ec1dfc7")
+	)
+	(wire
+		(pts
+			(xy 158.75 121.92) (xy 158.75 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a4a5175-bba4-4bef-9be4-355142c4ed47")
+	)
+	(wire
+		(pts
+			(xy 27.94 87.63) (xy 27.94 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bda617f-5666-471c-80ca-c5d24b678ad7")
+	)
+	(wire
+		(pts
 			(xy 151.13 55.88) (xy 187.96 55.88)
 		)
 		(stroke
@@ -6189,6 +6928,26 @@
 			(type default)
 		)
 		(uuid "2d89e5cf-ff73-4fcd-bc8f-07a9ca2e9938")
+	)
+	(wire
+		(pts
+			(xy 190.5 152.4) (xy 190.5 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d9049e7-717d-4b30-9fd8-2b60f80b12c7")
+	)
+	(wire
+		(pts
+			(xy 96.52 31.75) (xy 96.52 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e5210b9-ddba-4414-b28b-57f51ad329f1")
 	)
 	(wire
 		(pts
@@ -6202,6 +6961,16 @@
 	)
 	(wire
 		(pts
+			(xy 191.77 66.04) (xy 191.77 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fdddefe-c50b-4e47-ac5d-490a41f94b3b")
+	)
+	(wire
+		(pts
 			(xy 238.76 24.13) (xy 241.3 24.13)
 		)
 		(stroke
@@ -6209,6 +6978,66 @@
 			(type default)
 		)
 		(uuid "30031fd7-4bf9-4955-ad46-8b281a8ef8b3")
+	)
+	(wire
+		(pts
+			(xy 191.77 74.93) (xy 198.12 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "322ebf3b-016f-4578-bd8f-28f512406ab2")
+	)
+	(wire
+		(pts
+			(xy 124.46 93.98) (xy 128.27 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32694423-7dc5-4c88-bd32-fc2be9df1d5d")
+	)
+	(wire
+		(pts
+			(xy 121.92 72.39) (xy 118.11 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32c04835-e84f-4808-804d-ed03c4cbe371")
+	)
+	(wire
+		(pts
+			(xy 156.21 124.46) (xy 146.05 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33392149-2acd-4e8a-9c06-62430ebfaa7c")
+	)
+	(wire
+		(pts
+			(xy 27.94 104.14) (xy 27.94 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "345a0bc5-98f8-421f-9f60-b7e3ef0ae3b7")
+	)
+	(wire
+		(pts
+			(xy 120.65 100.33) (xy 120.65 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3543fb0d-ba6b-48f6-9519-4d65a5a67925")
 	)
 	(wire
 		(pts
@@ -6222,6 +7051,86 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 129.54) (xy 208.28 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3691a133-12fa-484b-a1ec-b9f802693860")
+	)
+	(wire
+		(pts
+			(xy 69.85 111.76) (xy 124.46 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36c2ff79-c827-4a2a-ae45-5bc146a32900")
+	)
+	(wire
+		(pts
+			(xy 19.05 101.6) (xy 29.21 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37b216b5-1458-4ab6-b131-63d1c34e2d53")
+	)
+	(wire
+		(pts
+			(xy 130.81 25.4) (xy 146.05 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38fb3bde-5664-4bc3-91ce-619eea144d84")
+	)
+	(wire
+		(pts
+			(xy 73.66 100.33) (xy 69.85 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3949c079-b739-497b-807b-db959fffeae6")
+	)
+	(wire
+		(pts
+			(xy 121.92 97.79) (xy 119.38 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "398f467a-87f9-4471-9671-94c363921c25")
+	)
+	(wire
+		(pts
+			(xy 190.5 152.4) (xy 190.5 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a306908-582b-4451-b3fb-18119ccac35a")
+	)
+	(wire
+		(pts
+			(xy 181.61 86.36) (xy 186.69 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3baebe1f-4352-4e67-a726-ecead66eac1d")
+	)
+	(wire
+		(pts
 			(xy 198.12 30.48) (xy 198.12 36.83)
 		)
 		(stroke
@@ -6229,6 +7138,46 @@
 			(type default)
 		)
 		(uuid "3c0aa058-198b-4a79-b001-cdcfe8d1df65")
+	)
+	(wire
+		(pts
+			(xy 73.66 102.87) (xy 72.39 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c753d3c-2cb9-4816-a8ca-8a32fbfd3495")
+	)
+	(wire
+		(pts
+			(xy 106.68 143.51) (xy 113.03 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d545a77-5476-48eb-ad23-90764e23e27c")
+	)
+	(wire
+		(pts
+			(xy 121.92 102.87) (xy 121.92 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4014bb70-9d32-4be3-8ca1-48c4fed2163e")
+	)
+	(wire
+		(pts
+			(xy 120.65 124.46) (xy 146.05 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "434156f3-f179-4431-b089-f0c3136814a8")
 	)
 	(wire
 		(pts
@@ -6242,6 +7191,46 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 134.62) (xy 204.47 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "438b96d6-2a46-43cb-8951-ece502c8df9f")
+	)
+	(wire
+		(pts
+			(xy 218.44 161.29) (xy 218.44 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44415d86-75a5-4c15-8a51-ef2050d84896")
+	)
+	(wire
+		(pts
+			(xy 210.82 144.78) (xy 218.44 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "469848ca-b47b-4809-aa79-324e1f2d3bcb")
+	)
+	(wire
+		(pts
+			(xy 190.5 129.54) (xy 193.04 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "476ab25f-9c7c-4b94-b265-7c3a5ea11b57")
+	)
+	(wire
+		(pts
 			(xy 190.5 40.64) (xy 190.5 35.56)
 		)
 		(stroke
@@ -6249,6 +7238,66 @@
 			(type default)
 		)
 		(uuid "47f14b5b-12b5-431e-938c-f05d654e7321")
+	)
+	(wire
+		(pts
+			(xy 190.5 163.83) (xy 203.2 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4931d092-3a09-4f6e-a7d5-0df56b04fc94")
+	)
+	(wire
+		(pts
+			(xy 148.59 27.94) (xy 148.59 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49668931-03bf-448e-9e22-191f9c931566")
+	)
+	(wire
+		(pts
+			(xy 212.09 66.04) (xy 205.74 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49cd7f5d-c086-4f66-b53a-90e41fbc6b41")
+	)
+	(wire
+		(pts
+			(xy 25.4 58.42) (xy 25.4 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49e0ec3d-b739-4f09-a063-15f0b7936e00")
+	)
+	(wire
+		(pts
+			(xy 27.94 34.29) (xy 27.94 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a1a55a1-6fce-4c06-a81b-392d84e81130")
+	)
+	(wire
+		(pts
+			(xy 25.4 73.66) (xy 25.4 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c58e4bd-92b5-487b-bda2-da44dcd3d327")
 	)
 	(wire
 		(pts
@@ -6262,7 +7311,57 @@
 	)
 	(wire
 		(pts
-			(xy 275.59 38.1) (xy 241.3 38.1)
+			(xy 29.21 104.14) (xy 27.94 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53612b84-fc77-45a1-9147-1d4957ffe892")
+	)
+	(wire
+		(pts
+			(xy 163.83 66.04) (xy 163.83 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53a44754-69f0-4c96-a8aa-766ac8235631")
+	)
+	(wire
+		(pts
+			(xy 27.94 97.79) (xy 60.96 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53ca69a1-dbee-44a8-b43f-325078a6f02c")
+	)
+	(wire
+		(pts
+			(xy 139.7 22.86) (xy 139.7 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55321f1b-a49e-44b7-9fd3-e94896aae882")
+	)
+	(wire
+		(pts
+			(xy 161.29 167.64) (xy 152.4 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "559069ef-503a-4db9-bdd4-13cf1c85fcd4")
+	)
+	(wire
+		(pts
+			(xy 241.3 38.1) (xy 248.92 38.1)
 		)
 		(stroke
 			(width 0)
@@ -6282,6 +7381,26 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 99.06) (xy 128.27 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ad037d4-6579-49e8-8303-73b57b84ccae")
+	)
+	(wire
+		(pts
+			(xy 120.65 96.52) (xy 128.27 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b5b3ba3-349c-40ec-b792-b3a0bb946769")
+	)
+	(wire
+		(pts
 			(xy 213.36 26.67) (xy 222.25 26.67)
 		)
 		(stroke
@@ -6289,6 +7408,66 @@
 			(type default)
 		)
 		(uuid "5c414227-c9e7-476d-bcf5-b44db5d14fdc")
+	)
+	(wire
+		(pts
+			(xy 68.58 90.17) (xy 73.66 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cd4d9f6-5406-41d0-b3c9-986c8dc28197")
+	)
+	(wire
+		(pts
+			(xy 19.05 68.58) (xy 19.05 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d64f70e-fe85-4d79-8aca-15d13c77f24a")
+	)
+	(wire
+		(pts
+			(xy 177.8 152.4) (xy 190.5 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d87a704-170c-4ba2-b640-d16e1dfe6b69")
+	)
+	(wire
+		(pts
+			(xy 125.73 54.61) (xy 125.73 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fee4323-3cd3-4d3e-b475-ce1d44938694")
+	)
+	(wire
+		(pts
+			(xy 163.83 66.04) (xy 191.77 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62ffb0c9-8214-4e67-ac42-850d3cd17c1b")
+	)
+	(wire
+		(pts
+			(xy 198.12 74.93) (xy 198.12 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63110d01-ee68-4fda-b15d-9628676d5a09")
 	)
 	(wire
 		(pts
@@ -6312,6 +7491,106 @@
 	)
 	(wire
 		(pts
+			(xy 113.03 130.81) (xy 113.03 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64b2f191-a376-4af8-9473-cd23fe827083")
+	)
+	(wire
+		(pts
+			(xy 27.94 78.74) (xy 52.07 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "661dda51-3593-4f9a-a93c-cff4b2ca4584")
+	)
+	(wire
+		(pts
+			(xy 120.65 124.46) (xy 120.65 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67a8c6d2-ec8c-4ccd-a3cb-978f01898bbc")
+	)
+	(wire
+		(pts
+			(xy 152.4 146.05) (xy 168.91 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68332d74-322b-4be0-9ca4-13514db71620")
+	)
+	(wire
+		(pts
+			(xy 153.67 135.89) (xy 177.8 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68c1ed5d-b333-41bd-b825-278360f6ddf4")
+	)
+	(wire
+		(pts
+			(xy 106.68 130.81) (xy 113.03 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a24c31e-215f-4326-9399-5ee4e75e1bb9")
+	)
+	(wire
+		(pts
+			(xy 190.5 144.78) (xy 203.2 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c55c085-8969-4988-af8a-eb410afd780e")
+	)
+	(wire
+		(pts
+			(xy 133.35 30.48) (xy 133.35 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d622430-a5b2-4874-9c49-30c6e8e9e885")
+	)
+	(wire
+		(pts
+			(xy 248.92 49.53) (xy 251.46 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e037c37-3c9e-4148-bc62-194fc751b27b")
+	)
+	(wire
+		(pts
+			(xy 210.82 161.29) (xy 218.44 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e3d4d66-451d-49d1-9279-10a1c6f612db")
+	)
+	(wire
+		(pts
 			(xy 241.3 38.1) (xy 241.3 24.13)
 		)
 		(stroke
@@ -6332,6 +7611,56 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 139.7) (xy 148.59 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74f0af7f-7a6d-496f-b6ca-bba01143f599")
+	)
+	(wire
+		(pts
+			(xy 261.62 49.53) (xy 265.43 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75fd4816-edd5-40ec-a2bc-04931c44db55")
+	)
+	(wire
+		(pts
+			(xy 186.69 86.36) (xy 186.69 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79879382-9a01-4466-a89b-b279b6537028")
+	)
+	(wire
+		(pts
+			(xy 275.59 49.53) (xy 265.43 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c8e6cf2-9fe2-42b3-ae78-5e4c467d2a61")
+	)
+	(wire
+		(pts
+			(xy 66.04 92.71) (xy 73.66 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cd631c6-6f84-47a8-b383-12ddef99af44")
+	)
+	(wire
+		(pts
 			(xy 195.58 35.56) (xy 190.5 35.56)
 		)
 		(stroke
@@ -6339,6 +7668,36 @@
 			(type default)
 		)
 		(uuid "7e54be99-aef5-4056-8181-3438e46dc05a")
+	)
+	(wire
+		(pts
+			(xy 265.43 49.53) (xy 265.43 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f07daf1-e5b0-4b96-a44e-4afaccf9f339")
+	)
+	(wire
+		(pts
+			(xy 27.94 31.75) (xy 38.1 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "813c7063-e74d-46fb-8da2-a277fc873aa7")
+	)
+	(wire
+		(pts
+			(xy 151.13 139.7) (xy 151.13 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81acd0df-c94d-4e34-9bab-c5866890de22")
 	)
 	(wire
 		(pts
@@ -6352,6 +7711,66 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 127) (xy 204.47 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82b692c3-fe98-465f-aee5-4c4f7baaede3")
+	)
+	(wire
+		(pts
+			(xy 106.68 133.35) (xy 106.68 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83579756-45a6-452d-bb32-530191da21cb")
+	)
+	(wire
+		(pts
+			(xy 265.43 38.1) (xy 275.59 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "838df532-ab02-4482-b488-638d9745c17e")
+	)
+	(wire
+		(pts
+			(xy 106.68 44.45) (xy 125.73 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "845f5193-9629-4436-a519-dbe2189c02e6")
+	)
+	(wire
+		(pts
+			(xy 25.4 55.88) (xy 29.21 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "845fcc71-50ab-42f0-a833-85abf9baaf1e")
+	)
+	(wire
+		(pts
+			(xy 67.31 114.3) (xy 123.19 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84e822b2-8166-43f3-8f2d-3e6abf8337f6")
+	)
+	(wire
+		(pts
 			(xy 187.96 33.02) (xy 193.04 33.02)
 		)
 		(stroke
@@ -6359,6 +7778,76 @@
 			(type default)
 		)
 		(uuid "853d36c8-3256-4d20-8b42-4f7dccee1eab")
+	)
+	(wire
+		(pts
+			(xy 48.26 95.25) (xy 48.26 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8612e040-26d4-49de-ab66-2a732f27aef7")
+	)
+	(wire
+		(pts
+			(xy 204.47 134.62) (xy 204.47 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86767f5d-29a1-4b37-a6a1-d3e53c2fbd14")
+	)
+	(wire
+		(pts
+			(xy 163.83 132.08) (xy 208.28 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8892e174-f7c3-48c7-a0b2-efc85e859e1c")
+	)
+	(wire
+		(pts
+			(xy 118.11 57.15) (xy 118.11 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "893565d7-1248-416f-8b8b-45a6b100613f")
+	)
+	(wire
+		(pts
+			(xy 29.21 106.68) (xy 25.4 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ada1dee-4867-483d-95f8-7e514271d9e0")
+	)
+	(wire
+		(pts
+			(xy 210.82 158.75) (xy 210.82 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e01067d-2cb1-460a-b1c3-385d14ecd85d")
+	)
+	(wire
+		(pts
+			(xy 163.83 64.77) (xy 163.83 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8edb746c-cce5-40e8-976c-416aa0f66b88")
 	)
 	(wire
 		(pts
@@ -6372,6 +7861,16 @@
 	)
 	(wire
 		(pts
+			(xy 72.39 102.87) (xy 72.39 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90ff67b8-0057-41a7-afe5-85369b7a0456")
+	)
+	(wire
+		(pts
 			(xy 187.96 33.02) (xy 187.96 30.48)
 		)
 		(stroke
@@ -6379,6 +7878,16 @@
 			(type default)
 		)
 		(uuid "91ec0db9-397b-4027-9e17-e6efd50c722d")
+	)
+	(wire
+		(pts
+			(xy 63.5 74.93) (xy 73.66 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92a755b9-8028-423d-803c-73b214216fe3")
 	)
 	(wire
 		(pts
@@ -6392,6 +7901,36 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 101.6) (xy 125.73 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95c15101-faaa-448c-9f55-cbb38b04dabe")
+	)
+	(wire
+		(pts
+			(xy 67.31 97.79) (xy 67.31 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96dc8f48-952f-4d10-93da-a388717c856e")
+	)
+	(wire
+		(pts
+			(xy 19.05 68.58) (xy 29.21 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97adb57d-810d-425a-8931-9f81aa347f79")
+	)
+	(wire
+		(pts
 			(xy 203.2 50.8) (xy 205.74 50.8)
 		)
 		(stroke
@@ -6402,6 +7941,76 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 71.12) (xy 27.94 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98d603e8-78b8-4499-911f-c032a1976471")
+	)
+	(wire
+		(pts
+			(xy 29.21 90.17) (xy 25.4 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a925b45-4573-4fbb-99dc-ca6f067819bb")
+	)
+	(wire
+		(pts
+			(xy 52.07 80.01) (xy 52.07 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c87b43b-adf0-44ac-a300-4950835d27bb")
+	)
+	(wire
+		(pts
+			(xy 120.65 130.81) (xy 120.65 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e46f22d-3a5b-415b-b5d8-c64716afd57c")
+	)
+	(wire
+		(pts
+			(xy 52.07 80.01) (xy 68.58 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e741742-4b99-4219-8792-6f3d59b3012a")
+	)
+	(wire
+		(pts
+			(xy 147.32 139.7) (xy 147.32 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e9adebc-2637-421e-a101-60cb897fad6d")
+	)
+	(wire
+		(pts
+			(xy 121.92 72.39) (xy 121.92 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fcc5a7f-f6b8-439f-937d-b9b4edf43639")
+	)
+	(wire
+		(pts
 			(xy 205.74 40.64) (xy 205.74 50.8)
 		)
 		(stroke
@@ -6409,6 +8018,86 @@
 			(type default)
 		)
 		(uuid "a11e9438-dc36-4b27-9e4f-2e1831932374")
+	)
+	(wire
+		(pts
+			(xy 111.76 41.91) (xy 116.84 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3802103-3ffb-4da6-97ee-9640d806b964")
+	)
+	(wire
+		(pts
+			(xy 248.92 48.26) (xy 248.92 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7628263-061f-4cb7-8d16-9c76179aed71")
+	)
+	(wire
+		(pts
+			(xy 177.8 135.89) (xy 177.8 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a82f0d20-0a05-4d52-99e0-78c8346c0044")
+	)
+	(wire
+		(pts
+			(xy 191.77 86.36) (xy 198.12 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8f10f6c-25df-4da6-9319-e8642a8ab4fc")
+	)
+	(wire
+		(pts
+			(xy 248.92 38.1) (xy 265.43 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa8f3308-d883-474b-88bb-17eadd43bef2")
+	)
+	(wire
+		(pts
+			(xy 218.44 144.78) (xy 218.44 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab111bd9-e001-4eef-bf7e-bcde432e79eb")
+	)
+	(wire
+		(pts
+			(xy 132.08 139.7) (xy 129.54 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abb24c03-5961-419c-9d5d-831fba003f01")
+	)
+	(wire
+		(pts
+			(xy 19.05 85.09) (xy 29.21 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac675141-a5b4-4452-b907-948a548f6378")
 	)
 	(wire
 		(pts
@@ -6442,6 +8131,26 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 148.59) (xy 210.82 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae5c6ee2-887f-47ab-b246-e33da02fb373")
+	)
+	(wire
+		(pts
+			(xy 212.09 62.23) (xy 212.09 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b318bb98-2ac5-44bc-92b0-8d8ea8c2d385")
+	)
+	(wire
+		(pts
 			(xy 205.74 30.48) (xy 205.74 40.64)
 		)
 		(stroke
@@ -6449,6 +8158,116 @@
 			(type default)
 		)
 		(uuid "b4bd517f-39ec-4ec8-a7dd-f212868b633a")
+	)
+	(wire
+		(pts
+			(xy 163.83 121.92) (xy 163.83 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5b12bf3-b589-41aa-b5f3-fa42304e845f")
+	)
+	(wire
+		(pts
+			(xy 19.05 50.8) (xy 19.05 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b607c3dd-8584-4f6d-9b0d-fbfef2651c6b")
+	)
+	(wire
+		(pts
+			(xy 60.96 97.79) (xy 60.96 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b662e30a-a207-4255-b273-f764e1ba3987")
+	)
+	(wire
+		(pts
+			(xy 139.7 168.91) (xy 147.32 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6c31842-e17d-45da-b895-d9686b3912e7")
+	)
+	(wire
+		(pts
+			(xy 147.32 139.7) (xy 148.59 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7249ecb-7020-4912-82e2-eade73afb155")
+	)
+	(wire
+		(pts
+			(xy 73.66 95.25) (xy 48.26 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb59ef2f-7670-4464-8576-08fb342ccd04")
+	)
+	(wire
+		(pts
+			(xy 152.4 146.05) (xy 139.7 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc25457d-b34a-4035-bf4c-80460cc3cb96")
+	)
+	(wire
+		(pts
+			(xy 152.4 167.64) (xy 152.4 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc2ccd51-526d-4c67-b903-7928b6900618")
+	)
+	(wire
+		(pts
+			(xy 63.5 128.27) (xy 63.5 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcc8a4c3-1629-422a-bda5-91195d328dfc")
+	)
+	(wire
+		(pts
+			(xy 27.94 80.01) (xy 52.07 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdb5059c-4331-425c-a3ba-af13e704c7f2")
+	)
+	(wire
+		(pts
+			(xy 123.19 114.3) (xy 123.19 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be55d52a-2f38-4d96-b025-9d5d94b1617c")
 	)
 	(wire
 		(pts
@@ -6462,6 +8281,26 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 121.92) (xy 151.13 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0c056cd-536d-4be4-a125-7a0ac664599a")
+	)
+	(wire
+		(pts
+			(xy 146.05 25.4) (xy 146.05 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4014be4-416e-462d-ad1c-9509b35a8330")
+	)
+	(wire
+		(pts
 			(xy 203.2 31.75) (xy 203.2 30.48)
 		)
 		(stroke
@@ -6472,6 +8311,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 30.48) (xy 133.35 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5838908-9047-40ce-8dab-5e940cc282fd")
+	)
+	(wire
+		(pts
 			(xy 213.36 25.4) (xy 213.36 26.67)
 		)
 		(stroke
@@ -6479,6 +8328,16 @@
 			(type default)
 		)
 		(uuid "c71892b4-f5bd-4f00-a277-00412d4c2d20")
+	)
+	(wire
+		(pts
+			(xy 19.05 85.09) (xy 19.05 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c97971b5-81cb-4406-a176-3a48df6bbdd7")
 	)
 	(wire
 		(pts
@@ -6512,6 +8371,26 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 111.76) (xy 25.4 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce72f7e7-5f05-4d55-97d3-b2ad0c7f5456")
+	)
+	(wire
+		(pts
+			(xy 121.92 71.12) (xy 121.92 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce9c7b33-752d-431c-a063-726a4228abba")
+	)
+	(wire
+		(pts
 			(xy 190.5 40.64) (xy 195.58 40.64)
 		)
 		(stroke
@@ -6532,6 +8411,56 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 90.17) (xy 25.4 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d11f4bf1-de02-486e-9139-112041bd469a")
+	)
+	(wire
+		(pts
+			(xy 68.58 80.01) (xy 68.58 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1a5eeb1-7992-4214-a0ce-19f14e46f377")
+	)
+	(wire
+		(pts
+			(xy 275.59 49.53) (xy 275.59 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1e9caf6-2afb-40bb-be0f-c3c4d5d88ca9")
+	)
+	(wire
+		(pts
+			(xy 186.69 86.36) (xy 191.77 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2eede5a-7106-407e-a8e5-c97a9dc2d194")
+	)
+	(wire
+		(pts
+			(xy 19.05 111.76) (xy 25.4 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d35fe7bf-0e99-4686-afa6-ce0614c0bd43")
+	)
+	(wire
+		(pts
 			(xy 203.2 40.64) (xy 205.74 40.64)
 		)
 		(stroke
@@ -6542,6 +8471,26 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 168.91) (xy 139.7 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4460ec7-be60-46e3-97a7-e3e4df73809f")
+	)
+	(wire
+		(pts
+			(xy 73.66 97.79) (xy 67.31 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7d262cb-c022-4a03-95a0-77d52c661dce")
+	)
+	(wire
+		(pts
 			(xy 190.5 35.56) (xy 190.5 30.48)
 		)
 		(stroke
@@ -6549,6 +8498,36 @@
 			(type default)
 		)
 		(uuid "d811698b-1e54-4e81-a154-c5b1c4adfae6")
+	)
+	(wire
+		(pts
+			(xy 121.92 74.93) (xy 119.38 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8cacb64-6940-4f3d-b313-5ce462fe1a87")
+	)
+	(wire
+		(pts
+			(xy 168.91 146.05) (xy 168.91 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8deb72f-c8ff-4a68-9dc6-f115e5084b79")
+	)
+	(wire
+		(pts
+			(xy 190.5 125.73) (xy 190.5 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da39350f-cf57-430a-923f-a3f43d071764")
 	)
 	(wire
 		(pts
@@ -6582,6 +8561,206 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 27.94) (xy 148.59 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd831e58-0aee-4712-b97d-a46d57a0df6d")
+	)
+	(wire
+		(pts
+			(xy 96.52 44.45) (xy 104.14 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "deb7b6e8-5186-433c-a74b-7b70d5a43ddc")
+	)
+	(wire
+		(pts
+			(xy 146.05 121.92) (xy 146.05 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df14a375-ccad-4284-92ee-4cbf80476e86")
+	)
+	(wire
+		(pts
+			(xy 142.24 139.7) (xy 147.32 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df88ba6e-ee50-46b0-b109-ef4e81fa5eec")
+	)
+	(wire
+		(pts
+			(xy 19.05 53.34) (xy 27.94 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e04cd880-3c0a-44f8-aade-8ccd59b4b8b9")
+	)
+	(wire
+		(pts
+			(xy 121.92 83.82) (xy 121.92 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1d1d9af-40ad-4b90-a3bd-ac673d1df6a1")
+	)
+	(wire
+		(pts
+			(xy 25.4 46.99) (xy 25.4 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2a5e97c-a4f6-4c8e-a6cd-8ddeca082e1c")
+	)
+	(wire
+		(pts
+			(xy 156.21 121.92) (xy 156.21 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e42ad4f7-70a2-4704-9dab-646b9a76218c")
+	)
+	(wire
+		(pts
+			(xy 19.05 53.34) (xy 19.05 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5332cd9-6705-4de9-b73a-1dfa00dbeb0e")
+	)
+	(wire
+		(pts
+			(xy 114.3 124.46) (xy 120.65 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6bb304a-768f-40f2-91a7-d70b3026298b")
+	)
+	(wire
+		(pts
+			(xy 203.2 144.78) (xy 203.2 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eabf6a0f-ea12-4f0e-984e-40c0411b7207")
+	)
+	(wire
+		(pts
+			(xy 104.14 41.91) (xy 104.14 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0ebd599-3265-4d82-a123-ef74ae8b2d45")
+	)
+	(wire
+		(pts
+			(xy 119.38 102.87) (xy 121.92 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4ff4fb9-34fd-4e89-bb19-97726004a971")
+	)
+	(wire
+		(pts
+			(xy 106.68 41.91) (xy 106.68 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f68a0589-f05c-410b-8c74-44c2ab3e5805")
+	)
+	(wire
+		(pts
+			(xy 29.21 87.63) (xy 27.94 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6b54c3e-9219-43c8-8036-3284a5d34af5")
+	)
+	(wire
+		(pts
+			(xy 139.7 146.05) (xy 139.7 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6fccaeb-f4ab-484d-bd29-a08d091a2e23")
+	)
+	(wire
+		(pts
+			(xy 25.4 106.68) (xy 25.4 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f78fe886-1dc2-497f-9dfe-220edaeec9f5")
+	)
+	(wire
+		(pts
+			(xy 275.59 48.26) (xy 275.59 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9406dd1-d9a2-4b94-b9fd-4d35cfbbfffa")
+	)
+	(wire
+		(pts
+			(xy 208.28 127) (xy 204.47 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faba1f35-929f-40be-8f67-b3d9d61986c7")
+	)
+	(wire
+		(pts
+			(xy 119.38 100.33) (xy 120.65 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fabaf1e1-d4e0-44d0-98bd-843b45233651")
+	)
+	(wire
+		(pts
 			(xy 177.8 30.48) (xy 177.8 44.45)
 		)
 		(stroke
@@ -6600,9 +8779,212 @@
 		)
 		(uuid "fe3c7b27-6889-4b8e-bab3-b4e0889a6403")
 	)
+	(wire
+		(pts
+			(xy 52.07 78.74) (xy 66.04 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff08d6ee-5800-4d11-b2f3-77794b3209f5")
+	)
+	(symbol
+		(lib_id "easyeda2kicad:CL05B104KO5NNNC")
+		(at 27.94 39.37 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "11398963-596d-48c8-8f90-d10cf3c2d55e")
+		(property "Reference" "C12"
+			(at 31.75 39.3699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "CL05B104KO5NNNC"
+			(at 24.13 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:C0402"
+			(at 35.56 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05B104KO5NNNC_100nF-104-10-16V_C1525.html"
+			(at 38.1 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF (104) ±10% 16V"
+			(at 27.94 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 40.64 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 43.18 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
+			(at 45.72 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5483a302-35b2-49cc-929a-0af1845c11ee")
+		)
+		(pin "2"
+			(uuid "e76cafd6-3578-4186-921c-39b9ee55b799")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 120.65 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "20b21ef5-a804-4ecc-afb4-b40a4d6008c1")
+		(property "Reference" "#PWR025"
+			(at 120.65 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 120.65 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 120.65 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1b76c9e2-bf08-4c6b-bec2-d3a7c68f82f9")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "easyeda2kicad:DRV5053OAQDBZRQ1")
-		(at 60.96 106.68 0)
+		(at 34.29 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6613,7 +8995,7 @@
 		(fields_autoplaced yes)
 		(uuid "241d5742-3243-46bf-88f9-e56c340f8452")
 		(property "Reference" "HE4"
-			(at 67.31 105.4099 0)
+			(at 40.64 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6624,7 +9006,8 @@
 			)
 		)
 		(property "Value" "DRV5053OAQDBZRQ1"
-			(at 67.31 107.9499 0)
+			(at 40.64 105.4099 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6635,7 +9018,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 60.96 116.84 0)
+			(at 34.29 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6646,7 +9029,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C2654961.pdf"
-			(at 60.96 119.38 0)
+			(at 34.29 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6657,7 +9040,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 60.96 106.68 0)
+			(at 34.29 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6668,7 +9051,7 @@
 			)
 		)
 		(property "Manufacturer" "TI(德州仪器)"
-			(at 60.96 121.92 0)
+			(at 34.29 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6679,7 +9062,7 @@
 			)
 		)
 		(property "MPN" "DRV5053OAQDBZRQ1"
-			(at 60.96 124.46 0)
+			(at 34.29 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6690,7 +9073,7 @@
 			)
 		)
 		(property "LCSC Part" "C2654961"
-			(at 60.96 127 0)
+			(at 34.29 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6719,8 +9102,8 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL05B104KO5NNNC")
-		(at 63.5 166.37 0)
+		(lib_id "power:GND")
+		(at 275.59 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6729,29 +9112,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2786ae4b-9c5f-4f81-831c-7f2a5c1b01dc")
-		(property "Reference" "C4"
-			(at 63.5 160.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CL05B104KO5NNNC"
-			(at 63.5 162.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:C0402"
-			(at 63.5 173.99 0)
+		(uuid "24a4874a-55d1-4a76-bbc8-d9fd98e2d5d9")
+		(property "Reference" "#PWR023"
+			(at 275.59 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6761,8 +9124,18 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05B104KO5NNNC_100nF-104-10-16V_C1525.html"
-			(at 63.5 176.53 0)
+		(property "Value" "GND"
+			(at 275.59 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 275.59 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6772,8 +9145,8 @@
 				)
 			)
 		)
-		(property "Description" "100nF (104) ±10% 16V"
-			(at 63.5 166.37 0)
+		(property "Datasheet" ""
+			(at 275.59 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6783,30 +9156,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 63.5 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 63.5 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C1525"
-			(at 63.5 184.15 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 275.59 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6817,23 +9168,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "d3484b5b-8ba6-4699-b1c7-65a5b7ba1957")
-		)
-		(pin "2"
-			(uuid "14959b06-3b2f-4b4d-9027-1f32a380ae4d")
+			(uuid "8d78a6f6-c8b5-4d51-a1ae-b72eb86bbb5a")
 		)
 		(instances
 			(project "midi-tonnetz-v0.0"
 				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
-					(reference "C4")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10A105KB8NNNC")
-		(at 102.87 146.05 0)
+		(lib_id "power:GND")
+		(at 139.7 171.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6842,29 +9190,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2986f1c4-653b-4f11-8334-e28ac087a932")
-		(property "Reference" "C6"
-			(at 102.87 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CL10A105KB8NNNC"
-			(at 102.87 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:C0603"
-			(at 102.87 153.67 0)
+		(uuid "28d21921-0352-4864-99b6-eabee8523fe7")
+		(property "Reference" "#PWR08"
+			(at 139.7 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6874,8 +9202,18 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10A105KB8NNNC_1uF-105-10-50V_C15849.html"
-			(at 102.87 156.21 0)
+		(property "Value" "GND"
+			(at 139.7 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6885,8 +9223,8 @@
 				)
 			)
 		)
-		(property "Description" "1uF (105) ±10% 50V"
-			(at 102.87 146.05 0)
+		(property "Datasheet" ""
+			(at 139.7 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6896,8 +9234,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 102.87 158.75 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 139.7 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6906,39 +9244,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "MPN" "CL10A105KB8NNNC"
-			(at 102.87 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C15849"
-			(at 102.87 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "32e4eef6-33a4-4d5e-a770-e5e7a5e5b77e")
 		)
 		(pin "1"
-			(uuid "2d254062-0f77-43dc-bfe7-ae2653e39c62")
+			(uuid "504cf105-2a0c-4475-89f3-2dabe7b3e954")
 		)
 		(instances
 			(project "midi-tonnetz-v0.0"
 				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
-					(reference "C6")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -6969,6 +9282,7 @@
 		)
 		(property "Value" "CL10A226MQ8NRNC"
 			(at 226.06 33.0199 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7061,7 +9375,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:CL05C100JB5NNNC")
-		(at 123.19 144.78 0)
+		(at 137.16 139.7 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7072,7 +9386,7 @@
 		(fields_autoplaced yes)
 		(uuid "2eab4aa7-17c4-4ee0-bc77-0933406c0141")
 		(property "Reference" "C8"
-			(at 123.19 138.43 0)
+			(at 137.16 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7082,7 +9396,8 @@
 			)
 		)
 		(property "Value" "CL05C100JB5NNNC"
-			(at 123.19 140.97 0)
+			(at 137.16 135.89 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7092,7 +9407,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:C0402"
-			(at 123.19 152.4 0)
+			(at 137.16 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7103,7 +9418,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05C100JB5NNNC_10pF-100-5-50V_C32949.html"
-			(at 123.19 154.94 0)
+			(at 137.16 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7114,7 +9429,7 @@
 			)
 		)
 		(property "Description" "10pF (100) ±5% 50V"
-			(at 123.19 144.78 0)
+			(at 137.16 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7125,7 +9440,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 123.19 157.48 0)
+			(at 137.16 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7136,7 +9451,7 @@
 			)
 		)
 		(property "MPN" "CL05C100JB5NNNC"
-			(at 123.19 160.02 0)
+			(at 137.16 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7147,7 +9462,7 @@
 			)
 		)
 		(property "LCSC Part" "C32949"
-			(at 123.19 162.56 0)
+			(at 137.16 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7173,8 +9488,86 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 104.14 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "32212049-3fc1-4de6-82b7-312222d8a884")
+		(property "Reference" "#PWR019"
+			(at 104.14 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 104.14 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 104.14 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b5e6eb02-a585-4b0c-b80a-50c6ec170545")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "easyeda2kicad:CL05B104KO5NNNC")
-		(at 82.55 166.37 0)
+		(at 19.05 106.68 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7185,17 +9578,19 @@
 		(fields_autoplaced yes)
 		(uuid "328b47d1-99d8-4f9f-ab6b-8cbc56604cb9")
 		(property "Reference" "C15"
-			(at 82.55 160.02 0)
+			(at 22.86 106.6799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "CL05B104KO5NNNC"
-			(at 82.55 162.56 0)
+			(at 22.86 106.68 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7205,7 +9600,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:C0402"
-			(at 82.55 173.99 0)
+			(at 11.43 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7216,7 +9611,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05B104KO5NNNC_100nF-104-10-16V_C1525.html"
-			(at 82.55 176.53 0)
+			(at 8.89 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7227,7 +9622,7 @@
 			)
 		)
 		(property "Description" "100nF (104) ±10% 16V"
-			(at 82.55 166.37 0)
+			(at 19.05 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7238,7 +9633,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 82.55 179.07 0)
+			(at 6.35 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7249,7 +9644,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KO5NNNC"
-			(at 82.55 181.61 0)
+			(at 3.81 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7260,7 +9655,7 @@
 			)
 		)
 		(property "LCSC Part" "C1525"
-			(at 82.55 184.15 0)
+			(at 1.27 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7286,8 +9681,8 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10A106KP8NNNC")
-		(at 123.19 157.48 0)
+		(lib_id "easyeda2kicad:CL10A226MQ8NRNC")
+		(at 275.59 43.18 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7296,29 +9691,32 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3520656d-b75a-4e6e-ab65-236b7bbb25da")
-		(property "Reference" "C3"
-			(at 123.19 151.13 0)
+		(uuid "32a0e63a-ee6f-4c16-aacb-118dfe6bf3b7")
+		(property "Reference" "C10"
+			(at 279.4 41.9099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "CL10A106KP8NNNC"
-			(at 123.19 153.67 0)
+		(property "Value" "CL10A226MQ8NRNC"
+			(at 279.4 44.4499 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "easyeda2kicad:C0603"
-			(at 123.19 165.1 0)
+			(at 267.97 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7328,8 +9726,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10A106KP8NNNC_10uF-106-10-10V_C19702.html"
-			(at 123.19 167.64 0)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10A226MQ8NRNC_22uF-226-20-6-3V_C59461.html"
+			(at 265.43 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7340,7 +9738,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 123.19 157.48 0)
+			(at 275.59 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7351,7 +9749,200 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 123.19 170.18 0)
+			(at 262.89 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A226MQ8NRNC"
+			(at 260.35 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C59461"
+			(at 257.81 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1e4b157c-91bc-4a1b-95e6-b3c5171c6ecc")
+		)
+		(pin "1"
+			(uuid "b998a5d4-8b23-49c0-ac77-c7b062f999ba")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 190.5 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "33bb8687-c4a3-4342-9084-490dd6275cbf")
+		(property "Reference" "#PWR027"
+			(at 190.5 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 190.5 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 190.5 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd6bbc07-201a-410c-bdcf-1b713f57678a")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:CL10A106KP8NNNC")
+		(at 113.03 138.43 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3520656d-b75a-4e6e-ab65-236b7bbb25da")
+		(property "Reference" "C3"
+			(at 116.84 138.4299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CL10A106KP8NNNC"
+			(at 116.84 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:C0603"
+			(at 105.41 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10A106KP8NNNC_10uF-106-10-10V_C19702.html"
+			(at 102.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 113.03 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 100.33 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7362,7 +9953,7 @@
 			)
 		)
 		(property "MPN" "CL10A106KP8NNNC"
-			(at 123.19 172.72 0)
+			(at 97.79 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7373,7 +9964,7 @@
 			)
 		)
 		(property "LCSC Part" "C19702"
-			(at 123.19 175.26 0)
+			(at 95.25 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7399,121 +9990,8 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10A105KB8NNNC")
-		(at 102.87 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3f6f657e-6733-49a5-9f87-8d074accdf2a")
-		(property "Reference" "C5"
-			(at 102.87 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CL10A105KB8NNNC"
-			(at 102.87 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:C0603"
-			(at 102.87 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10A105KB8NNNC_1uF-105-10-50V_C15849.html"
-			(at 102.87 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1uF (105) ±10% 50V"
-			(at 102.87 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 102.87 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10A105KB8NNNC"
-			(at 102.87 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C15849"
-			(at 102.87 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "19a9abcb-536f-44ab-8d08-e0da62f0d8ee")
-		)
-		(pin "1"
-			(uuid "2af90bd5-8235-4085-afcf-fa19012efd51")
-		)
-		(instances
-			(project "midi-tonnetz-v0.0"
-				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "easyeda2kicad:CL05B104KO5NNNC")
-		(at 82.55 156.21 0)
+		(at 52.07 86.36 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7524,17 +10002,19 @@
 		(fields_autoplaced yes)
 		(uuid "4549d273-5a09-42b0-9724-17ac4a6106ec")
 		(property "Reference" "C14"
-			(at 82.55 149.86 0)
+			(at 55.88 86.3599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "CL05B104KO5NNNC"
-			(at 82.55 152.4 0)
+			(at 55.88 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7544,7 +10024,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:C0402"
-			(at 82.55 163.83 0)
+			(at 44.45 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7555,7 +10035,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05B104KO5NNNC_100nF-104-10-16V_C1525.html"
-			(at 82.55 166.37 0)
+			(at 41.91 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7566,7 +10046,7 @@
 			)
 		)
 		(property "Description" "100nF (104) ±10% 16V"
-			(at 82.55 156.21 0)
+			(at 52.07 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7577,7 +10057,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 82.55 168.91 0)
+			(at 39.37 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7588,7 +10068,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KO5NNNC"
-			(at 82.55 171.45 0)
+			(at 36.83 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7599,7 +10079,7 @@
 			)
 		)
 		(property "LCSC Part" "C1525"
-			(at 82.55 173.99 0)
+			(at 34.29 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7648,6 +10128,7 @@
 		)
 		(property "Value" "STM32F042K6T6"
 			(at 187.96 83.4546 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7906,6 +10387,119 @@
 		)
 	)
 	(symbol
+		(lib_id "easyeda2kicad:CL10A105KB8NNNC")
+		(at 198.12 81.28 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "542e5088-e868-451c-af67-53766202927f")
+		(property "Reference" "C5"
+			(at 201.676 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CL10A105KB8NNNC"
+			(at 201.93 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:C0603"
+			(at 190.5 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10A105KB8NNNC_1uF-105-10-50V_C15849.html"
+			(at 187.96 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1uF (105) ±10% 50V"
+			(at 198.12 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 185.42 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A105KB8NNNC"
+			(at 182.88 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C15849"
+			(at 180.34 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1048ef25-2648-4759-8407-16ed12ca9186")
+		)
+		(pin "1"
+			(uuid "d971dd40-96a9-4e70-8381-d7967c4e50a3")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "easyeda2kicad:USB-TYPE-C-019")
 		(at 191.77 25.4 180)
 		(unit 1)
@@ -8054,8 +10648,8 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:0402WGF5101TCE")
-		(at 63.5 190.5 0)
+		(lib_id "power:GND")
+		(at 218.44 163.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8064,9 +10658,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "607ae51c-8a88-4e27-9a4e-1b75729225f1")
-		(property "Reference" "R4"
-			(at 63.5 184.15 0)
+		(uuid "60121cd5-c9da-420e-aae7-5d822fcf676c")
+		(property "Reference" "#PWR09"
+			(at 218.44 170.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8075,18 +10670,175 @@
 				)
 			)
 		)
-		(property "Value" "0402WGF5101TCE"
-			(at 63.5 186.69 0)
+		(property "Value" "GND"
+			(at 218.44 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 218.44 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3129b1e8-cfda-43d7-aff3-3f2ea5673a00")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 121.92 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "622b0508-c7f2-440a-8c18-f31d77605976")
+		(property "Reference" "#PWR017"
+			(at 121.92 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 121.92 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 121.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da904e80-4928-4f0f-b200-8356fe659ac6")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0402WGF1002TCE")
+		(at 125.73 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "62a6743b-33f6-4d3a-987f-75e6a3d858a9")
+		(property "Reference" "R1"
+			(at 128.27 48.2599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0402WGF1002TCE"
+			(at 128.27 50.7999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(property "Footprint" "easyeda2kicad:R0402"
-			(at 63.5 198.12 0)
+			(at 133.35 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8096,8 +10848,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_5-1KR-5101-1_C25905.html"
-			(at 63.5 200.66 0)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C25744.html"
+			(at 135.89 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8107,8 +10859,8 @@
 				)
 			)
 		)
-		(property "Description" "5.1KΩ (5101) ±1%"
-			(at 63.5 190.5 0)
+		(property "Description" "10KΩ (1002) ±1%"
+			(at 125.73 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8119,7 +10871,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 63.5 203.2 0)
+			(at 138.43 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8129,8 +10881,8 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF5101TCE"
-			(at 63.5 205.74 0)
+		(property "MPN" "0402WGF1002TCE"
+			(at 140.97 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8140,8 +10892,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25905"
-			(at 63.5 208.28 0)
+		(property "LCSC Part" "C25744"
+			(at 143.51 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8150,25 +10902,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "8a544095-2e79-41f5-a133-643cc7b3d35c")
 		)
 		(pin "1"
-			(uuid "9f70d54e-ad29-478c-8f47-b669141d7a0d")
+			(uuid "9cfdfef9-6b1e-4dbe-821f-77a91b7514f8")
+		)
+		(pin "2"
+			(uuid "a46d1690-1abc-49ca-981f-7c66fb6519fb")
 		)
 		(instances
 			(project "midi-tonnetz-v0.0"
 				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
-					(reference "R4")
+					(reference "R1")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:TS-1187A-B-A-B")
-		(at 92.71 24.13 0)
+		(lib_id "easyeda2kicad:BLM18PG121SN1D_C14709")
+		(at 200.66 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8177,9 +10929,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6c531d17-b173-4f86-be26-293aadb3239b")
-		(property "Reference" "S1"
-			(at 92.71 16.51 0)
+		(uuid "679c2ce2-ed02-49b5-aff0-47318e0c28bf")
+		(property "Reference" "FB1"
+			(at 200.63 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8188,18 +10940,20 @@
 				)
 			)
 		)
-		(property "Value" "TS-1187A-B-A-B"
-			(at 92.71 19.05 0)
+		(property "Value" "BLM18PG121SN1D_C14709"
+			(at 201.8999 63.5 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5"
-			(at 92.71 36.83 0)
+		(property "Footprint" "easyeda2kicad:L0603"
+			(at 200.66 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8209,8 +10963,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Tactile-Switches_XKB-Enterprise-TS-1187-B-A-A_C318884.html"
-			(at 92.71 39.37 0)
+		(property "Datasheet" "https://lcsc.com/product-detail/Ferrite-Beads-And-Chips_MuRata_BLM18PG121SN1D_120R-25-at100MHz_C14709.html"
+			(at 200.66 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8221,7 +10975,316 @@
 			)
 		)
 		(property "Description" ""
-			(at 92.71 24.13 0)
+			(at 200.66 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "muRata(村田)"
+			(at 200.66 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BLM18PG121SN1D"
+			(at 200.66 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C14709"
+			(at 200.66 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e9f04c2-c5b5-466e-b806-d019cec65fd5")
+		)
+		(pin "2"
+			(uuid "eb88f48f-950e-42fa-b5eb-290a155e502e")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "FB1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:CL05B104KO5NNNC")
+		(at 118.11 62.23 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6a9f7556-e8d5-4d6f-81dc-8a4a9ff9910b")
+		(property "Reference" "C11"
+			(at 121.92 60.9599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "CL05B104KO5NNNC"
+			(at 121.92 63.4999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:C0402"
+			(at 125.73 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05B104KO5NNNC_100nF-104-10-16V_C1525.html"
+			(at 128.27 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF (104) ±10% 16V"
+			(at 118.11 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 130.81 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 133.35 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
+			(at 135.89 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "65168f19-e5a9-48ec-8692-7ea582dc76c2")
+		)
+		(pin "2"
+			(uuid "50ea00af-c0d7-43b4-b16d-476f08bba2a0")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 204.47 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ac7346e-6276-4268-b09f-87b5d59fae3c")
+		(property "Reference" "#PWR010"
+			(at 204.47 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 204.47 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 204.47 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 204.47 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "12ccda59-47a8-4ef0-b4d4-b7fb3256bbe5")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:TS-1187A-B-A-B")
+		(at 205.74 153.67 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6c531d17-b173-4f86-be26-293aadb3239b")
+		(property "Reference" "S1"
+			(at 212.09 152.3999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TS-1187A-B-A-B"
+			(at 212.09 154.9399 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5"
+			(at 218.44 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Tactile-Switches_XKB-Enterprise-TS-1187-B-A-A_C318884.html"
+			(at 220.98 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8232,7 +11295,7 @@
 			)
 		)
 		(property "Manufacturer" "XKB Connection(中国星坤)"
-			(at 92.71 41.91 0)
+			(at 223.52 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8243,7 +11306,7 @@
 			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
-			(at 92.71 44.45 0)
+			(at 226.06 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8254,7 +11317,7 @@
 			)
 		)
 		(property "LCSC Part" "C318884"
-			(at 92.71 46.99 0)
+			(at 228.6 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8287,7 +11350,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:DRV5053OAQDBZRQ1")
-		(at 60.96 73.66 0)
+		(at 34.29 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8298,7 +11361,7 @@
 		(fields_autoplaced yes)
 		(uuid "6c8b7f64-b17b-46e3-a06f-feb69944fb2d")
 		(property "Reference" "HE2"
-			(at 67.31 72.3899 0)
+			(at 40.64 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8309,7 +11372,8 @@
 			)
 		)
 		(property "Value" "DRV5053OAQDBZRQ1"
-			(at 67.31 74.9299 0)
+			(at 40.64 72.3899 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8320,7 +11384,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 60.96 83.82 0)
+			(at 34.29 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8331,7 +11395,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C2654961.pdf"
-			(at 60.96 86.36 0)
+			(at 34.29 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8342,7 +11406,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 60.96 73.66 0)
+			(at 34.29 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8353,7 +11417,7 @@
 			)
 		)
 		(property "Manufacturer" "TI(德州仪器)"
-			(at 60.96 88.9 0)
+			(at 34.29 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8364,7 +11428,7 @@
 			)
 		)
 		(property "MPN" "DRV5053OAQDBZRQ1"
-			(at 60.96 91.44 0)
+			(at 34.29 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8375,7 +11439,7 @@
 			)
 		)
 		(property "LCSC Part" "C2654961"
-			(at 60.96 93.98 0)
+			(at 34.29 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8404,8 +11468,8 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL05B104KO5NNNC")
-		(at 82.55 134.62 0)
+		(lib_id "power:+3V3")
+		(at 114.3 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8414,29 +11478,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6fddc1c4-a800-453b-b396-bade1cd2e444")
-		(property "Reference" "C12"
-			(at 82.55 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CL05B104KO5NNNC"
-			(at 82.55 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:C0402"
-			(at 82.55 142.24 0)
+		(uuid "6dad193f-c48e-4096-b6db-51c491167486")
+		(property "Reference" "#PWR07"
+			(at 114.3 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8446,8 +11490,18 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05B104KO5NNNC_100nF-104-10-16V_C1525.html"
-			(at 82.55 144.78 0)
+		(property "Value" "+3V3"
+			(at 114.3 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8457,8 +11511,8 @@
 				)
 			)
 		)
-		(property "Description" "100nF (104) ±10% 16V"
-			(at 82.55 134.62 0)
+		(property "Datasheet" ""
+			(at 114.3 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8468,30 +11522,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 82.55 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 82.55 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C1525"
-			(at 82.55 152.4 0)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 114.3 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8502,15 +11534,205 @@
 			)
 		)
 		(pin "1"
-			(uuid "7e80b488-ddec-4cc1-af31-dfbf4071112e")
-		)
-		(pin "2"
-			(uuid "9c3660f7-2acf-4827-ae10-90abf51709ce")
+			(uuid "7c8f9ecd-b80c-405e-871d-33538f7a28f7")
 		)
 		(instances
 			(project "midi-tonnetz-v0.0"
 				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
-					(reference "C12")
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:CL10A105KB8NNNC")
+		(at 265.43 43.18 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ed3c149-33a8-4e28-8999-d2cda598916b")
+		(property "Reference" "C6"
+			(at 269.24 43.1799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CL10A105KB8NNNC"
+			(at 269.24 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:C0603"
+			(at 257.81 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10A105KB8NNNC_1uF-105-10-50V_C15849.html"
+			(at 255.27 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1uF (105) ±10% 50V"
+			(at 265.43 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 252.73 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A105KB8NNNC"
+			(at 250.19 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C15849"
+			(at 247.65 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "60e964df-9610-423e-8591-e4a623a4e839")
+		)
+		(pin "1"
+			(uuid "01db148f-62df-4c95-b62d-4a5cc849da0f")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 186.69 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6fcd7e98-3e8b-482a-ac0f-424407ed28d5")
+		(property "Reference" "#PWR011"
+			(at 186.69 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 186.69 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 186.69 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "66583a72-94e2-4e04-9f21-6b58050a83c6")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -8595,8 +11817,164 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 72.39 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "788a7b79-7708-43a7-b289-51abbd4f0afe")
+		(property "Reference" "#PWR016"
+			(at 72.39 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 72.39 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 72.39 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.39 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 72.39 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4856d3ae-779b-47a6-be9d-e70856dcdf72")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 133.35 34.29 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7e4cfc6e-651f-49e4-a574-43983dcf6369")
+		(property "Reference" "#PWR014"
+			(at 133.35 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 133.35 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 133.35 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "93e807b1-4df1-4dfc-8f13-81fdda55d9de")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "easyeda2kicad:X322516MMB4SI")
-		(at 92.71 46.99 0)
+		(at 149.86 156.21 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8607,27 +11985,30 @@
 		(fields_autoplaced yes)
 		(uuid "80891011-7c82-4197-bb77-dfa040234ba8")
 		(property "Reference" "X1"
-			(at 92.71 36.83 0)
+			(at 156.21 154.9399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "X322516MMB4SI"
-			(at 92.71 39.37 0)
+			(at 156.21 157.4799 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" "easyeda2kicad:CRYSTAL-SMD_4P-L3.2-W2.5-BL"
-			(at 92.71 57.15 0)
+			(at 160.02 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8638,7 +12019,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/SMD-Crystals_16MHz-10PF_C112972.html"
-			(at 92.71 59.69 0)
+			(at 162.56 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8649,7 +12030,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 92.71 46.99 0)
+			(at 149.86 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8660,7 +12041,7 @@
 			)
 		)
 		(property "Manufacturer" "YXC(扬兴晶振)"
-			(at 92.71 62.23 0)
+			(at 165.1 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8671,7 +12052,7 @@
 			)
 		)
 		(property "MPN" "X322516MMB4SI"
-			(at 92.71 64.77 0)
+			(at 167.64 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8682,7 +12063,7 @@
 			)
 		)
 		(property "LCSC Part" "C112972"
-			(at 92.71 67.31 0)
+			(at 170.18 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8708,119 +12089,6 @@
 			(project "midi-tonnetz-v0.0"
 				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
 					(reference "X1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "easyeda2kicad:KT-0603R")
-		(at 62.23 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "80ae9857-823c-464d-880e-74eedb8f9502")
-		(property "Reference" "D3"
-			(at 60.96 30.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "KT-0603R"
-			(at 60.96 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:LED-SMD_L1.6-W0.8-R-RD"
-			(at 62.23 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_Red-LED-0603_C2286.html"
-			(at 62.23 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0603"
-			(at 62.23 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "KENTO"
-			(at 62.23 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "KT-0603R"
-			(at 62.23 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C2286"
-			(at 62.23 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cee6901e-4bf4-442a-bae5-9a4d1396a666")
-		)
-		(pin "2"
-			(uuid "43618e60-d777-4b57-bef3-41b31683473e")
-		)
-		(instances
-			(project "midi-tonnetz-v0.0"
-				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
-					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -9139,7 +12407,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:CL05B104KO5NNNC")
-		(at 63.5 146.05 0)
+		(at 106.68 138.43 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9150,17 +12418,19 @@
 		(fields_autoplaced yes)
 		(uuid "886eafcb-194c-431d-801f-42c0bbd3169e")
 		(property "Reference" "C2"
-			(at 63.5 139.7 0)
+			(at 110.49 138.4299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "CL05B104KO5NNNC"
-			(at 63.5 142.24 0)
+			(at 110.49 138.43 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9170,7 +12440,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:C0402"
-			(at 63.5 153.67 0)
+			(at 99.06 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9181,7 +12451,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05B104KO5NNNC_100nF-104-10-16V_C1525.html"
-			(at 63.5 156.21 0)
+			(at 96.52 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9192,7 +12462,7 @@
 			)
 		)
 		(property "Description" "100nF (104) ±10% 16V"
-			(at 63.5 146.05 0)
+			(at 106.68 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9203,7 +12473,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 63.5 158.75 0)
+			(at 93.98 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9214,7 +12484,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KO5NNNC"
-			(at 63.5 161.29 0)
+			(at 91.44 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9225,7 +12495,7 @@
 			)
 		)
 		(property "LCSC Part" "C1525"
-			(at 63.5 163.83 0)
+			(at 88.9 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9245,6 +12515,353 @@
 			(project "midi-tonnetz-v0.0"
 				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0402WGF5101TCE")
+		(at 256.54 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "892b3666-4c69-4ba5-948c-18b3c300a099")
+		(property "Reference" "R4"
+			(at 256.286 46.736 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0402WGF5101TCE"
+			(at 256.54 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0402"
+			(at 256.54 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_5-1KR-5101-1_C25905.html"
+			(at 256.54 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "5.1KΩ (5101) ±1%"
+			(at 256.54 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 256.54 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF5101TCE"
+			(at 256.54 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25905"
+			(at 256.54 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c4273aa9-f6a1-47de-b376-14ae61ab5862")
+		)
+		(pin "1"
+			(uuid "a32bfddc-d064-442b-a087-26e31ae29c6f")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 52.07 68.58 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8d0b1348-855d-4aea-8f8d-0c2ca9335e9a")
+		(property "Reference" "#PWR029"
+			(at 52.07 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 52.07 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 52.07 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5f812014-d4fc-4bed-a8e0-6315c949abca")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 121.92 83.82 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "921fa108-f362-4c9f-bbd5-044d37d8b283")
+		(property "Reference" "#PWR015"
+			(at 121.92 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 121.92 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 121.92 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0dc28c0-dbf5-4829-956e-bbcb604ad146")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 163.83 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "927474f8-9ec6-4f16-90e8-83e604c24e81")
+		(property "Reference" "#PWR012"
+			(at 163.83 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at 163.83 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 163.83 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 163.83 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26e80353-47fa-49c5-a42c-9912e3de82f1")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -9330,7 +12947,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:PJ-320D")
-		(at 102.87 74.93 0)
+		(at 215.9 132.08 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9341,27 +12958,30 @@
 		(fields_autoplaced yes)
 		(uuid "9ae1e6a1-4f5e-4a79-a497-8b3e18e9ef77")
 		(property "Reference" "J3"
-			(at 100.46 67.31 0)
+			(at 226.06 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "PJ-320D"
-			(at 100.46 69.85 0)
+			(at 226.06 132.0799 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" "easyeda2kicad:AUDIO-SMD_PJ-320D-1"
-			(at 102.87 87.63 0)
+			(at 215.9 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9372,7 +12992,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Audio-Video-Connectors_SHOU-HAN-PJ-320D_C431535.html"
-			(at 102.87 90.17 0)
+			(at 215.9 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9383,7 +13003,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 102.87 74.93 0)
+			(at 215.9 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9394,7 +13014,7 @@
 			)
 		)
 		(property "Manufacturer" "SHOU HAN(首韩)"
-			(at 102.87 92.71 0)
+			(at 215.9 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9405,7 +13025,7 @@
 			)
 		)
 		(property "MPN" "PJ-320D"
-			(at 102.87 95.25 0)
+			(at 215.9 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9416,7 +13036,7 @@
 			)
 		)
 		(property "LCSC Part" "C431535"
-			(at 102.87 97.79 0)
+			(at 215.9 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9449,7 +13069,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:CL05C100JB5NNNC")
-		(at 123.19 134.62 0)
+		(at 160.02 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9460,7 +13080,7 @@
 		(fields_autoplaced yes)
 		(uuid "9ea93cb1-8a52-4296-8a97-baf295e7655e")
 		(property "Reference" "C7"
-			(at 123.19 128.27 0)
+			(at 160.02 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9470,7 +13090,8 @@
 			)
 		)
 		(property "Value" "CL05C100JB5NNNC"
-			(at 123.19 130.81 0)
+			(at 160.02 135.89 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9480,7 +13101,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:C0402"
-			(at 123.19 142.24 0)
+			(at 160.02 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9491,7 +13112,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05C100JB5NNNC_10pF-100-5-50V_C32949.html"
-			(at 123.19 144.78 0)
+			(at 160.02 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9502,7 +13123,7 @@
 			)
 		)
 		(property "Description" "10pF (100) ±5% 50V"
-			(at 123.19 134.62 0)
+			(at 160.02 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9513,7 +13134,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 123.19 147.32 0)
+			(at 160.02 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9524,7 +13145,7 @@
 			)
 		)
 		(property "MPN" "CL05C100JB5NNNC"
-			(at 123.19 149.86 0)
+			(at 160.02 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9535,7 +13156,7 @@
 			)
 		)
 		(property "LCSC Part" "C32949"
-			(at 123.19 152.4 0)
+			(at 160.02 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9681,7 +13302,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:DRV5053OAQDBZRQ1")
-		(at 60.96 58.42 0)
+		(at 34.29 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9692,7 +13313,7 @@
 		(fields_autoplaced yes)
 		(uuid "a2fcf2d2-20b2-4308-9c60-17f3a848889c")
 		(property "Reference" "HE1"
-			(at 67.31 57.1499 0)
+			(at 40.64 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9703,7 +13324,8 @@
 			)
 		)
 		(property "Value" "DRV5053OAQDBZRQ1"
-			(at 67.31 59.6899 0)
+			(at 40.64 57.1499 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9714,7 +13336,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 60.96 68.58 0)
+			(at 34.29 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9725,7 +13347,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C2654961.pdf"
-			(at 60.96 71.12 0)
+			(at 34.29 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9736,7 +13358,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 60.96 58.42 0)
+			(at 34.29 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9747,7 +13369,7 @@
 			)
 		)
 		(property "Manufacturer" "TI(德州仪器)"
-			(at 60.96 73.66 0)
+			(at 34.29 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9758,7 +13380,7 @@
 			)
 		)
 		(property "MPN" "DRV5053OAQDBZRQ1"
-			(at 60.96 76.2 0)
+			(at 34.29 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9769,7 +13391,7 @@
 			)
 		)
 		(property "LCSC Part" "C2654961"
-			(at 60.96 78.74 0)
+			(at 34.29 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9798,8 +13420,8 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL05B104KO5NNNC")
-		(at 63.5 156.21 0)
+		(lib_id "power:GND")
+		(at 38.1 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9808,29 +13430,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b10d0b93-2925-420f-92cc-05954b945194")
-		(property "Reference" "C11"
-			(at 63.5 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CL05B104KO5NNNC"
-			(at 63.5 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:C0402"
-			(at 63.5 163.83 0)
+		(uuid "ae7304d5-f1f6-4590-b089-4bc810bfefaf")
+		(property "Reference" "#PWR026"
+			(at 38.1 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9840,8 +13442,18 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05B104KO5NNNC_100nF-104-10-16V_C1525.html"
-			(at 63.5 166.37 0)
+		(property "Value" "GND"
+			(at 38.1 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9851,8 +13463,8 @@
 				)
 			)
 		)
-		(property "Description" "100nF (104) ±10% 16V"
-			(at 63.5 156.21 0)
+		(property "Datasheet" ""
+			(at 38.1 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9862,30 +13474,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 63.5 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 63.5 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C1525"
-			(at 63.5 173.99 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9896,15 +13486,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "fe8493ea-1d9c-43fe-99cf-c933cee89bdb")
-		)
-		(pin "2"
-			(uuid "4eab6508-ddba-4957-bffc-c92ed433f5d5")
+			(uuid "cfc6e385-ce5d-486b-9b39-9a6c19728348")
 		)
 		(instances
 			(project "midi-tonnetz-v0.0"
 				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
-					(reference "C11")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -9912,7 +13499,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:CD74HC4067M96")
-		(at 232.41 97.79 0)
+		(at 96.52 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9923,7 +13510,7 @@
 		(fields_autoplaced yes)
 		(uuid "b11d1e75-4950-454a-87c2-bb4884ba64db")
 		(property "Reference" "U2"
-			(at 232.41 76.2 0)
+			(at 96.52 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9933,7 +13520,7 @@
 			)
 		)
 		(property "Value" "CD74HC4067M96"
-			(at 232.41 78.74 0)
+			(at 96.52 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9943,7 +13530,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:SOIC-24_L15.4-W7.5-P1.27-LS10.3-BL"
-			(at 232.41 119.38 0)
+			(at 96.52 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9954,7 +13541,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/New-Arrivals_Texas-Instruments-Texas-Instruments-CD74HC4067M96_C496123.html"
-			(at 232.41 121.92 0)
+			(at 96.52 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9965,7 +13552,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 232.41 97.79 0)
+			(at 96.52 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9976,7 +13563,7 @@
 			)
 		)
 		(property "Manufacturer" "TI(德州仪器)"
-			(at 232.41 124.46 0)
+			(at 96.52 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9987,7 +13574,7 @@
 			)
 		)
 		(property "MPN" "CD74HC4067M96"
-			(at 232.41 127 0)
+			(at 96.52 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9998,7 +13585,7 @@
 			)
 		)
 		(property "LCSC Part" "C496123"
-			(at 232.41 129.54 0)
+			(at 96.52 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10090,8 +13677,8 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:0402WGF1002TCE")
-		(at 82.55 190.5 0)
+		(lib_id "power:GND")
+		(at 52.07 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10100,29 +13687,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b3c436d4-d6ce-4052-8e2b-92b760dc5681")
-		(property "Reference" "R1"
-			(at 82.55 184.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0402WGF1002TCE"
-			(at 82.55 186.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:R0402"
-			(at 82.55 198.12 0)
+		(uuid "b233ca24-09ac-438e-9f93-1dc08b5c2227")
+		(property "Reference" "#PWR028"
+			(at 52.07 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10132,8 +13699,18 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C25744.html"
-			(at 82.55 200.66 0)
+		(property "Value" "GND"
+			(at 52.07 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10143,8 +13720,8 @@
 				)
 			)
 		)
-		(property "Description" "10KΩ (1002) ±1%"
-			(at 82.55 190.5 0)
+		(property "Datasheet" ""
+			(at 52.07 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10154,30 +13731,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 82.55 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1002TCE"
-			(at 82.55 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C25744"
-			(at 82.55 208.28 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 52.07 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10188,15 +13743,168 @@
 			)
 		)
 		(pin "1"
-			(uuid "ff6c9fa1-3e45-4a01-940f-d56e200da266")
-		)
-		(pin "2"
-			(uuid "3c29cda3-d117-4341-b0b1-31e49ccd61f7")
+			(uuid "6132d440-2139-431e-853b-c13511a1217d")
 		)
 		(instances
 			(project "midi-tonnetz-v0.0"
 				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
-					(reference "R1")
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 116.84 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b4ee2e58-e101-4544-82a1-a457fb44b071")
+		(property "Reference" "#PWR018"
+			(at 116.84 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 116.84 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 116.84 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2242807f-be1d-4919-86dc-9d501960f6b0")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 139.7 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b69de8ee-df4e-4adb-b31c-eff60282c86f")
+		(property "Reference" "#PWR013"
+			(at 139.7 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 139.7 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 139.7 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0f3e0af-58d0-46c8-bf5e-0d82380ff2c8")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -10204,7 +13912,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:0603WAF1500T5E")
-		(at 102.87 185.42 0)
+		(at 198.12 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10215,7 +13923,7 @@
 		(fields_autoplaced yes)
 		(uuid "c4494706-0e9e-47ce-adcb-65fe8b9782fb")
 		(property "Reference" "R5"
-			(at 102.87 179.07 0)
+			(at 198.12 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10225,7 +13933,8 @@
 			)
 		)
 		(property "Value" "0603WAF1500T5E"
-			(at 102.87 181.61 0)
+			(at 198.12 125.73 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10235,7 +13944,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:R0603"
-			(at 102.87 193.04 0)
+			(at 198.12 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10246,7 +13955,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_150R-1500-1_C22808.html"
-			(at 102.87 195.58 0)
+			(at 198.12 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10257,7 +13966,7 @@
 			)
 		)
 		(property "Description" "150Ω (1500) ±1%"
-			(at 102.87 185.42 0)
+			(at 198.12 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10268,7 +13977,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 102.87 198.12 0)
+			(at 198.12 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10279,7 +13988,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1500T5E"
-			(at 102.87 200.66 0)
+			(at 198.12 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10290,7 +13999,7 @@
 			)
 		)
 		(property "LCSC Part" "C22808"
-			(at 102.87 203.2 0)
+			(at 198.12 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10310,6 +14019,314 @@
 			(project "midi-tonnetz-v0.0"
 				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 19.05 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c5c96b92-3ac6-4d9b-945c-8c542b86cd4f")
+		(property "Reference" "#PWR021"
+			(at 19.05 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 19.05 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 19.05 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 19.05 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 19.05 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "12e3c3e5-f355-4e08-b65e-02f06fc9e532")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:CL05B104KO5NNNC")
+		(at 120.65 138.43 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c8e2ca99-6154-40a0-8164-e62c3e4bad54")
+		(property "Reference" "C1"
+			(at 124.46 138.4299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CL05B104KO5NNNC"
+			(at 124.46 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:C0402"
+			(at 113.03 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05B104KO5NNNC_100nF-104-10-16V_C1525.html"
+			(at 110.49 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF (104) ±10% 16V"
+			(at 120.65 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 107.95 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 105.41 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
+			(at 102.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0daabca-900a-4254-be0d-bbf405590d30")
+		)
+		(pin "2"
+			(uuid "cc1545ae-755d-43cd-8d69-9907e0c62578")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:KT-0603R")
+		(at 247.65 43.18 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cbcd5bb5-b1a5-46da-a5cc-33d66c6ae2f4")
+		(property "Reference" "D3"
+			(at 252.73 43.1799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "KT-0603R"
+			(at 252.73 45.7199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:LED-SMD_L1.6-W0.8-R-RD"
+			(at 256.54 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Light-Emitting-Diodes-LED_Red-LED-0603_C2286.html"
+			(at 259.08 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0603"
+			(at 247.65 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KENTO"
+			(at 261.62 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KT-0603R"
+			(at 264.16 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2286"
+			(at 266.7 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "233a6dde-c18d-46b1-947a-cb25dff246d8")
+		)
+		(pin "2"
+			(uuid "42ff8e16-ae36-4d56-b035-0d731c2f0099")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -10339,6 +14356,7 @@
 		)
 		(property "Value" "0402WGF5101TCE"
 			(at 164.084 39.37 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10509,7 +14527,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:CL05B104KO5NNNC")
-		(at 82.55 146.05 0)
+		(at 52.07 73.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10520,17 +14538,19 @@
 		(fields_autoplaced yes)
 		(uuid "d5ba12ff-84cd-4fb6-a7d9-7a4af688204e")
 		(property "Reference" "C13"
-			(at 82.55 139.7 0)
+			(at 55.88 73.6599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "CL05B104KO5NNNC"
-			(at 82.55 142.24 0)
+			(at 48.26 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10540,7 +14560,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:C0402"
-			(at 82.55 153.67 0)
+			(at 59.69 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10551,7 +14571,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05B104KO5NNNC_100nF-104-10-16V_C1525.html"
-			(at 82.55 156.21 0)
+			(at 62.23 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10562,7 +14582,7 @@
 			)
 		)
 		(property "Description" "100nF (104) ±10% 16V"
-			(at 82.55 146.05 0)
+			(at 52.07 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10573,7 +14593,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 82.55 158.75 0)
+			(at 64.77 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10584,7 +14604,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KO5NNNC"
-			(at 82.55 161.29 0)
+			(at 67.31 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10595,7 +14615,7 @@
 			)
 		)
 		(property "LCSC Part" "C1525"
-			(at 82.55 163.83 0)
+			(at 69.85 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10699,8 +14719,8 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL05B104KO5NNNC")
-		(at 63.5 134.62 0)
+		(lib_id "power:GND")
+		(at 25.4 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10709,29 +14729,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d9656f12-71a2-4bd6-98f2-03f5bfc8317e")
-		(property "Reference" "C1"
-			(at 63.5 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CL05B104KO5NNNC"
-			(at 63.5 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:C0402"
-			(at 63.5 142.24 0)
+		(uuid "dafe8e46-d9f9-4d44-85b8-b01ec8f47e27")
+		(property "Reference" "#PWR022"
+			(at 25.4 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10741,8 +14741,18 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05B104KO5NNNC_100nF-104-10-16V_C1525.html"
-			(at 63.5 144.78 0)
+		(property "Value" "GND"
+			(at 25.4 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 25.4 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10752,8 +14762,8 @@
 				)
 			)
 		)
-		(property "Description" "100nF (104) ±10% 16V"
-			(at 63.5 134.62 0)
+		(property "Datasheet" ""
+			(at 25.4 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10763,30 +14773,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 63.5 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 63.5 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C1525"
-			(at 63.5 152.4 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 25.4 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10797,15 +14785,126 @@
 			)
 		)
 		(pin "1"
-			(uuid "868c1918-6eb1-4162-948a-3619855ad897")
-		)
-		(pin "2"
-			(uuid "56b432d4-3f49-4026-a8ad-34e581bce191")
+			(uuid "3c7e9922-e8ea-400e-b3e5-0321086b7ae1")
 		)
 		(instances
 			(project "midi-tonnetz-v0.0"
 				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
-					(reference "C1")
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:CL05B104KO5NNNC")
+		(at 191.77 80.01 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dd19b8db-0bbb-439c-ae1e-8a488eeb108b")
+		(property "Reference" "C4"
+			(at 193.04 80.264 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CL05B104KO5NNNC"
+			(at 195.58 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:C0402"
+			(at 184.15 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05B104KO5NNNC_100nF-104-10-16V_C1525.html"
+			(at 181.61 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF (104) ±10% 16V"
+			(at 191.77 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 179.07 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 176.53 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
+			(at 173.99 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "362b173e-003f-4953-bc31-1de6b1f8b40c")
+		)
+		(pin "2"
+			(uuid "773ccbbe-ad74-463d-a9f5-28f3ee61ff96")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -10813,7 +14912,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:PZ254R-11-04P")
-		(at 213.36 128.27 0)
+		(at 127 26.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10824,29 +14923,27 @@
 		(fields_autoplaced yes)
 		(uuid "df8d1501-e52b-4d7a-9a14-e1f453dadc36")
 		(property "Reference" "U5"
-			(at 218.44 126.9999 0)
+			(at 125.73 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "PZ254R-11-04P"
-			(at 218.44 129.5399 0)
+			(at 125.73 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "easyeda2kicad:HDR-TH_4P-P2.54-H-M-W10.4"
-			(at 213.36 139.7 0)
+			(at 127 15.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10857,7 +14954,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Pin-Header-Female-Header_XFCN-PZ254R-11-04P_C492412.html"
-			(at 213.36 142.24 0)
+			(at 127 12.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10868,7 +14965,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 213.36 128.27 0)
+			(at 127 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10879,7 +14976,7 @@
 			)
 		)
 		(property "Manufacturer" "XFCN(兴飞)"
-			(at 213.36 144.78 0)
+			(at 127 10.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10890,7 +14987,7 @@
 			)
 		)
 		(property "MPN" "PZ254R-11-04P"
-			(at 213.36 147.32 0)
+			(at 127 7.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10901,7 +14998,7 @@
 			)
 		)
 		(property "LCSC Part" "C492412"
-			(at 213.36 149.86 0)
+			(at 127 5.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10927,119 +15024,6 @@
 			(project "midi-tonnetz-v0.0"
 				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
 					(reference "U5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "easyeda2kicad:CL10A226MQ8NRNC")
-		(at 102.87 167.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e05a7305-0411-42ad-986a-7d1305ce12a8")
-		(property "Reference" "C10"
-			(at 102.87 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CL10A226MQ8NRNC"
-			(at 102.87 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:C0603"
-			(at 102.87 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10A226MQ8NRNC_22uF-226-20-6-3V_C59461.html"
-			(at 102.87 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 102.87 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 102.87 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10A226MQ8NRNC"
-			(at 102.87 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C59461"
-			(at 102.87 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "cce492ed-12de-47f5-ad34-dbbf8a567ceb")
-		)
-		(pin "1"
-			(uuid "1e8f08c8-0c2f-458d-a724-4545ce25401e")
-		)
-		(instances
-			(project "midi-tonnetz-v0.0"
-				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
-					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -11237,8 +15221,86 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 212.09 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e572b470-7da9-418a-9f20-9fadc6ae9705")
+		(property "Reference" "#PWR024"
+			(at 212.09 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 212.09 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 212.09 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 212.09 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 212.09 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e443de59-d39d-4df1-a72e-7338a6d5969a")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "easyeda2kicad:DRV5053OAQDBZRQ1")
-		(at 60.96 90.17 0)
+		(at 34.29 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11249,7 +15311,7 @@
 		(fields_autoplaced yes)
 		(uuid "e7b47a24-3f49-40fa-8f4c-a63664570321")
 		(property "Reference" "HE3"
-			(at 67.31 88.8999 0)
+			(at 40.64 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11260,7 +15322,8 @@
 			)
 		)
 		(property "Value" "DRV5053OAQDBZRQ1"
-			(at 67.31 91.4399 0)
+			(at 40.64 88.8999 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11271,7 +15334,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 60.96 100.33 0)
+			(at 34.29 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11282,7 +15345,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C2654961.pdf"
-			(at 60.96 102.87 0)
+			(at 34.29 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11293,7 +15356,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 60.96 90.17 0)
+			(at 34.29 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11304,7 +15367,7 @@
 			)
 		)
 		(property "Manufacturer" "TI(德州仪器)"
-			(at 60.96 105.41 0)
+			(at 34.29 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11315,7 +15378,7 @@
 			)
 		)
 		(property "MPN" "DRV5053OAQDBZRQ1"
-			(at 60.96 107.95 0)
+			(at 34.29 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11326,7 +15389,7 @@
 			)
 		)
 		(property "LCSC Part" "C2654961"
-			(at 60.96 110.49 0)
+			(at 34.29 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11355,121 +15418,8 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:BLM18PG121SN1D_C14709")
-		(at 60.96 26.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f0b73c4c-343f-472d-afa5-fef6ba37d8da")
-		(property "Reference" "FB1"
-			(at 60.93 20.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BLM18PG121SN1D_C14709"
-			(at 60.93 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "easyeda2kicad:L0603"
-			(at 60.96 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Ferrite-Beads-And-Chips_MuRata_BLM18PG121SN1D_120R-25-at100MHz_C14709.html"
-			(at 60.96 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 60.96 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "muRata(村田)"
-			(at 60.96 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "BLM18PG121SN1D"
-			(at 60.96 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C14709"
-			(at 60.96 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cd615ecd-8a89-4df5-a416-b4a3df46292e")
-		)
-		(pin "2"
-			(uuid "4d11c413-fcc8-427a-957a-b96896ad54c6")
-		)
-		(instances
-			(project "midi-tonnetz-v0.0"
-				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
-					(reference "FB1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "easyeda2kicad:MSK12C02-HB")
-		(at 243.84 60.96 0)
+		(at 105.41 35.56 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11480,7 +15430,7 @@
 		(fields_autoplaced yes)
 		(uuid "f6596592-487d-40b9-aba1-f9bc29440e24")
 		(property "Reference" "U4"
-			(at 236.22 61.9749 0)
+			(at 113.03 32.0049 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11491,7 +15441,7 @@
 			)
 		)
 		(property "Value" "MSK12C02-HB"
-			(at 236.22 64.5149 0)
+			(at 113.03 34.5449 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11502,7 +15452,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:SW-TH_MSK12C02-HB-1"
-			(at 243.84 72.39 0)
+			(at 105.41 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11513,7 +15463,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Toggle-Switches_SHOU-HAN-MSK12C02-HB_C431541.html"
-			(at 243.84 74.93 0)
+			(at 105.41 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11524,7 +15474,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 243.84 60.96 0)
+			(at 105.41 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11535,7 +15485,7 @@
 			)
 		)
 		(property "Manufacturer" "SHOU HAN(首韩)"
-			(at 243.84 77.47 0)
+			(at 105.41 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11546,7 +15496,7 @@
 			)
 		)
 		(property "MPN" "MSK12C02-HB"
-			(at 243.84 80.01 0)
+			(at 105.41 16.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11557,7 +15507,7 @@
 			)
 		)
 		(property "LCSC Part" "C431541"
-			(at 243.84 82.55 0)
+			(at 105.41 13.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11894,6 +15844,84 @@
 			(project "midi-tonnetz-v0.0"
 				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 118.11 54.61 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fa4f67fb-cc82-4a22-b1b8-3b36226688c5")
+		(property "Reference" "#PWR020"
+			(at 118.11 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 118.11 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 118.11 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "398ee67a-6fa8-421c-8207-f89439f5834a")
+		)
+		(instances
+			(project "midi-tonnetz-v0.0"
+				(path "/12aeae68-b47f-469f-8027-cd87e337a5ec"
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
