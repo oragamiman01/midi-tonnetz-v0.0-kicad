@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "Tonnetz") (type "KiCad") (uri "${KIPRJMOD}/Tonnetz.pretty") (options "") (descr "")))
