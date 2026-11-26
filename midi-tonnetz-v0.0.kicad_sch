@@ -6137,16 +6137,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "What capacitor goes here?"
-		(exclude_from_sim no)
-		(at 179.07 65.024 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "3137b5c4-0142-4a56-bee2-8bdc383871b5")
-	)
 	(junction
 		(at 25.4 111.76)
 		(diameter 0)
@@ -13205,6 +13195,7 @@
 		)
 		(property "Value" "AMS1117-3.3"
 			(at 260.35 16.51 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
